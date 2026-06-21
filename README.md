@@ -1,0 +1,2 @@
+# Project_California
+Built and compared multiple regression models (Linear Regression, and others) to predict California housing prices using the classic California Housing dataset. Covered data preprocessing, feature scaling, model training, and evaluation using metrics like RMSE and R². Built as a guided learning project to understand core ML workflows before applying them to original analysis projects.
